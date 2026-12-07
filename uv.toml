@@ -120,5 +120,6 @@ vllm-haystack = false
 watsonx-haystack = false
 weave-haystack = false
 weaviate-haystack = false
+webrouter-haystack = false
 whisper-haystack = false
 youcom-haystack = false
