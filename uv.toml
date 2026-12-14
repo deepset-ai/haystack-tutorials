@@ -12,6 +12,7 @@ exclude-newer = "P3D"
 [exclude-newer-package]
 haystack-ai = false
 haystack-experimental = false
+a2a-haystack = false
 agent-pack-haystack = false
 aimlapi-haystack = false
 alloydb-haystack = false
