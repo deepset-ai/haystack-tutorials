@@ -259,7 +259,7 @@ notebook = "49_TurboQuant_Quantization_with_HuggingFace.ipynb"
 aliases = []
 completion_time = "20 min"
 created_at = 2026-03-30
-dependencies = ["haystack-ai", "turboquant-vllm", "transformers-haystack"]
+dependencies = ["haystack-ai", "turboquant-vllm", "transformers-haystack", "transformers<5.24"]
 featured = false
 python_version = "3.12"
 
